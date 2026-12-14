@@ -1,0 +1,7 @@
+execution_id: INIT-6caa68191ce9
+execution_mode: bootstrap
+analysis_date: "2026-12-14T02:50:50+00:00"
+commit: 247f4cea36e52900893a1de0720358f595565012
+coverage: Tracked tree, file types and root project entry documents; runtime behavior is unverified.
+repository: KirkAlton-Class7/pyxel
+observations: KirkAlton-Class7/pyxel contains 284 tracked paths in the analyzed source tree. The largest recognized file groups are Python (58 .py files), Rust (57 .rs files), PNG (22 .png files), Markdown (21 .md files), YAML (4 .yml files), JavaScript (1 .js files).

@@ -1,0 +1,26 @@
+revision: 247f4cea36e52900893a1de0720358f595565012
+total: 284
+root_landmarks:
+  - LICENSE
+  - Makefile
+  - README.md
+file_groups:
+  - extension: .py
+    count: 58
+    kind: Python
+  - extension: .rs
+    count: 57
+    kind: Rust
+  - extension: .png
+    count: 22
+    kind: PNG
+  - extension: .md
+    count: 21
+    kind: Markdown
+  - extension: .yml
+    count: 4
+    kind: YAML
+  - extension: .js
+    count: 1
+    kind: JavaScript
+reproduce: git ls-tree -r --name-only <revision>

@@ -1,0 +1,18 @@
+evidence:
+  - id: EVID-001
+    source_kind: git_tree
+    revision: 247f4cea36e52900893a1de0720358f595565012
+    observed_at: "2026-12-14T02:50:50+00:00"
+    observation: 284 tracked paths outside RIKB and host skill directories.
+  - id: EVID-002
+    source_file: LICENSE
+    revision: 247f4cea36e52900893a1de0720358f595565012
+    observation: The reviewed revision includes LICENSE at the root.
+  - id: EVID-003
+    source_file: Makefile
+    revision: 247f4cea36e52900893a1de0720358f595565012
+    observation: The reviewed revision includes Makefile at the root.
+  - id: EVID-004
+    source_file: README.md
+    revision: 247f4cea36e52900893a1de0720358f595565012
+    observation: The reviewed revision includes README.md at the root.
